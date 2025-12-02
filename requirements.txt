@@ -49,6 +49,8 @@ django-ratelimit==4.1.0
 
 # Database Backup (Optional)
 django-dbbackup==4.0.2
+whitenoise
+gunicorn
 
 # Environment Management
 python-dotenv==1.0.0
